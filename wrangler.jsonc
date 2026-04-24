@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "20260424-fresh-cf-issue",
+  // Set this to today's date
+  "compatibility_date": "2026-04-24",
+  "main": "./server.js",
+}
